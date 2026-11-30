@@ -25,3 +25,17 @@ body {
   min-height: 100vh;
   background-color: #FFFCBD;
 }
+.banner {
+  background: linear-gradient(135deg, #ff9a44, #ff4c1b);
+  color: white;
+  text-align: center;
+  padding: 18px 20px;
+  box-shadow: 0 4px 15px rgba(252, 96, 118, 0.25);
+  margin-bottom: 25px;
+}
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #f5b041, transparent);
+  margin: 32px auto;
+}
