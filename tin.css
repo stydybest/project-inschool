@@ -39,3 +39,59 @@ hr {
   background: linear-gradient(to right, transparent, #f5b041, transparent);
   margin: 32px auto;
 }
+.khung-bai-tap {
+  background-color: #ffffff;
+  max-width: 900px;
+  margin: 30px auto 110px auto; /* Chừa 110px dưới đáy để không bị Nyan Cat che mất */
+  padding: 24px 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.khung-bai-tap h2 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.bang-bai-tap {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.bang-bai-tap th,
+.bang-bai-tap td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.bang-bai-tap th {
+  background-color: #fff3e0;
+  color: #d35400;
+  font-weight: 700;
+}
+
+.bang-bai-tap tr:hover {
+  background-color: #fafafa;
+}
+
+/* Nhãn trạng thái bo tròn */
+.trang-thai {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.trang-thai.xong {
+  background-color: #e6f4ea;
+  color: #1e7e34;
+}
+
+.trang-thai.chua {
+  background-color: #fce8e6;
+  color: #c5221f;
+}
