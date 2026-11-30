@@ -72,12 +72,9 @@ hr {
   color: #d35400;
   font-weight: 700;
 }
-
 .bang-bai-tap tr:hover {
   background-color: #fafafa;
 }
-
-/* Nhãn trạng thái bo tròn */
 .trang-thai {
   display: inline-block;
   padding: 5px 12px;
